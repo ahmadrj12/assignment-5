@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#dangerous-id {
+  color: rgb(249, 30, 1); /* red from ID */
+  font-size: 22px;
+}
+
+/* THIS WORKS! Overrides ID */
+#dangerous-id.make-it-red {
+  color: rgb(4, 15, 239); /* blue */
+}
+</style>
+
+<button id="dangerous-id" class="make-it-red">
+  I am now Blue!
+  </button>
+
+</body>
+</html>
